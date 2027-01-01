@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="3600" height="1020" viewBox="0 0 1800 510">
+  <title>恐龙厅 · 中生代景观与回廊剪影</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#172e35"/>
+      <stop offset=".3" stop-color="#4a737a"/>
+      <stop offset=".65" stop-color="#d1e0ca"/>
+      <stop offset="1" stop-color="#9eb3a4"/>
+    </linearGradient>
+    <linearGradient id="shale" x2="0" y2="1">
+      <stop stop-color="#8d8a62"/>
+      <stop offset="1" stop-color="#313932"/>
+    </linearGradient>
+    <linearGradient id="sand" x2="0" y2="1">
+      <stop stop-color="#c5b07f"/>
+      <stop offset="1" stop-color="#6b5940"/>
+    </linearGradient>
+    <path id="pine" d="M0 0l-1-33-21 6 9-8-5 1 10-9-6 2 7-9-6 2 6-8-5 3 7-9-4 1 5-7-2 1 6-17 6 17-3-2 6 9-5-1 8 8-5-1 5 7-6-3 8 11-5-2 8 8-7-2 10 8-18-6-1 33z"/>
+    <g id="grove">
+      <use xlink:href="#pine" transform="translate(0 3) scale(.58)"/>
+      <use xlink:href="#pine" transform="translate(10 1) scale(.7)"/>
+      <use xlink:href="#pine" transform="translate(20 0) scale(.79)"/>
+      <use xlink:href="#pine" transform="translate(31 1) scale(.62)"/>
+      <use xlink:href="#pine" transform="translate(39 6) scale(.48)"/>
+      <use xlink:href="#pine" transform="translate(43 8) scale(.83)"/>
+    </g>
+    <path id="cycad" d="M-3 2Q0-26-3-39Q-19-36-20-8Q-26-32-10-42Q-34-44-45-19Q-39-46-12-47Q-32-57-56-43Q-36-63-13-54Q-23-65-37-70Q-11-65-4-54L-10-79L0-61L11-83L7-58Q20-73 39-71Q19-63 11-55Q32-65 48-51Q28-57 15-50Q45-54 52-30Q37-47 14-43Q35-35 35-12Q21-38 6-40Q2-21 5 1Z"/>
+    <path id="fern" d="M0 0Q-38-36-66-13Q-44-42-10-17Q-20-37-41-46Q-17-42-4-28L-14-69L0-44L10-62L6-29Q21-49 43-48Q19-36 13-22Q42-39 64-17Q42-25 17-5L9 0Z"/>
+    <path id="flyer" d="M0 3L-22-10L-68-26L-19-16L-4-9L0-11L1-18L-2-23L5-20L12-28L9-16L5-14L4-8L24-17L73-27L29-11L6 4L9 12L3 8L0 17L-2 8L-7 13Z"/>
+    <path id="sauropod" d="M-227-18Q-211-28-181-28Q-111-26-69-58Q-51-78-32-80Q-5-83 31-75Q62-71 88-91Q126-121 146-132Q153-137 165-135Q175-132 174-124Q176-122 172-120L161-120L169-118Q166-115 153-117Q139-112 127-96Q88-49 65-43L62-19L64-7Q68-7 68-2L65 0H49Q46-7 48-14L45-34L42-20L37-7L43-3L42 0L24 0L24-9L31-28L30-38Q12-26-17-34L-22-18L-20-6Q-12-6-15 0H-33L-36-16L-37-35Q-41-25-50-22L-59-6L-53-3L-52 0H-71L-68-9L-58-25L-56-42Q-103-24-141-24Q-201-27-227-18Z"/>
+    <path id="runner" d="M-137-41Q-88-38-53-59Q-26-74 7-63L21-58Q31-63 29-77L27-80L31-84L36-92L53-94L68-88L73-79L70-76L58-77L53-72L42-74L48-69L62-70L65-67L54-64L45-64Q47-49 28-39L37-35L42-31L37-30L30-34L27-32L32-28L42-26L46-21L41-23L39-21L32-25L25-25L19-34Q4-28-11-36L-7-25L-21-12L-18-5L-9-4L-7-1L-23 0L-29-11L-28-16L-21-25L-31-36L-38-22L-56-16L-61-6L-50-3L-48 0H-68L-70-7L-62-21L-47-31L-44-46Q-91-34-137-41Z"/>
+    <path id="horned" d="M-120-33Q-92-42-76-56Q-55-73-15-72L16-70Q33-86 53-83L50-74L57-76L56-68L78-70L64-58L97-54L72-48L83-33L99-37L89-27L87-19L81-16L78-19L64-21L48-31L46-19L50-5L55-4L57 0H40L34-14L32-27L25-17L24-6L31 0H14L11-19L15-29Q-11-24-25-28L-40-18L-45-5L-38 0H-56L-54-12L-49-26L-60-28L-67-17L-70-5L-64 0H-82L-77-21L-70-41Z"/>
+    <path id="plates" d="M-151-14L-128-25L-133-39L-119-28L-116-48L-106-34L-97-40L-98-55L-82-49L-81-66L-68-58L-61-82L-45-67L-28-90L-16-70L2-78L6-63L22-66L25-54L38-53L40-44L52-42L51-34L80-18L87-12L86-7L72-8L64-14L38-25L34-7L39-2L39 0H25L23-21L17-5L21-1H6L7-25L-22-30L-28-16L-25-6L-17-2L-18 0H-39L-42-21L-51-10L-58-4L-53-1H-72L-65-14L-55-36Q-98-35-151-14Z"/>
+  </defs>
+
+  <!-- A continuous landscape cropped to three individual framed panels. -->
+  <rect width="1800" height="334" fill="url(#sky)"/>
+  <circle cx="122" cy="116" r="33" fill="#f0dda6"/>
+  <path fill="#ebecdc" opacity=".29" d="M0 107L103 91L213 110L276 109L351 130L147 112L0 118ZM348 112L442 99L514 103L600 121L502 112ZM602 78L670 95L801 93L862 117L711 104L683 110L600 97ZM920 99L1117 88L1173 105L1070 99L1003 108ZM1205 92L1389 111L1452 135L1352 115L1211 110ZM1523 110L1609 100L1681 109L1800 82V121L1611 119Z"/>
+  <path fill="#8da5a0" d="M0 122L91 156L131 149L156 143L179 149L221 129L236 141L288 170L354 149L456 183L494 148L564 141L598 116L682 174L714 163L732 171L765 155L853 180L961 139L979 138L1044 168L1077 149L1133 173L1179 152L1217 170L1288 133L1368 175L1388 169L1442 174L1513 123L1538 136L1580 125L1607 153L1697 163L1794 114L1800 116V334H0Z"/>
+  <path fill="#647e78" d="M0 166L83 173L210 205L326 160L398 175L465 149L562 189L611 182L652 149L717 179L749 169L911 197L1004 169L1139 172L1199 154L1299 163L1386 203L1422 207L1560 162L1641 172L1800 143V334H0Z"/>
+  <g fill="#4a695e">
+    <use xlink:href="#grove" transform="translate(196 211) scale(.48)"/>
+    <use xlink:href="#grove" transform="translate(242 205) scale(.71)"/>
+    <use xlink:href="#grove" transform="translate(417 186) scale(.58)"/>
+    <use xlink:href="#grove" transform="translate(764 214) scale(.67)"/>
+    <use xlink:href="#grove" transform="translate(800 212) scale(.85)"/>
+    <use xlink:href="#grove" transform="translate(1051 180) scale(.91)"/>
+    <use xlink:href="#grove" transform="translate(1302 192) scale(.74)"/>
+    <use xlink:href="#grove" transform="translate(1341 198) scale(.58)"/>
+    <use xlink:href="#grove" transform="translate(1604 180) scale(.91)"/>
+  </g>
+  <path fill="#4a695e" d="M0 157Q227 239 283 188Q363 157 496 179L585 224L721 189L847 208L1056 173L1201 200L1324 183L1539 214L1659 161L1800 197V334H0Z"/>
+  <path fill="#b3c1a8" d="M0 208L527 227L624 213L793 217L933 236L1191 204L1405 224L1800 193V334H0Z"/>
+  <path fill="#d8d9b4" d="M0 232L235 229L156 236L312 240L114 241L0 239ZM700 226L892 231L890 236L689 229ZM1170 222L1364 229L1320 232L1221 227L1180 228ZM1415 227L1798 204L1800 212Z"/>
+  <path fill="url(#sand)" d="M0 213Q182 268 323 247T620 244Q722 233 842 251T1041 253L1187 221L1403 248L1572 255L1800 211V334H0Z"/>
+  <g fill="#2b4240">
+    <use xlink:href="#cycad" transform="translate(102 251) scale(1.53)"/>
+    <use xlink:href="#grove" transform="translate(466 257) scale(1.89)"/>
+    <use xlink:href="#pine" transform="translate(715 238) scale(1.22)"/>
+    <use xlink:href="#cycad" transform="translate(1127 239) scale(1.76)"/>
+    <use xlink:href="#cycad" transform="translate(1298 249) scale(1.11)"/>
+    <use xlink:href="#grove" transform="translate(1704 217) scale(1.42)"/>
+    <use xlink:href="#flyer" transform="translate(433 93) rotate(11) scale(.66)"/>
+    <use xlink:href="#flyer" transform="translate(501 77) rotate(21) scale(.44)"/>
+    <use xlink:href="#flyer" transform="translate(1320 88) rotate(-16) scale(.61)"/>
+    <use xlink:href="#sauropod" transform="translate(827 237) scale(-.62 .62)"/>
+    <use xlink:href="#runner" transform="translate(1568 242) scale(.93)"/>
+  </g>
+  <g fill="#212e2a">
+    <use xlink:href="#runner" transform="translate(336 271) scale(1.35)"/>
+    <use xlink:href="#runner" transform="translate(207 278) scale(.65)"/>
+    <use xlink:href="#sauropod" transform="translate(887 266) scale(1.121)"/>
+    <use xlink:href="#plates" transform="translate(1092 280) scale(.83)"/>
+    <use xlink:href="#horned" transform="translate(1412 272) scale(1.32)"/>
+    <use xlink:href="#horned" transform="translate(1684 280) scale(-1.16 1.16)"/>
+  </g>
+  <path fill="url(#shale)" d="M0 245L171 284L379 269L494 282L688 234L870 278L1004 262L1121 281L1256 232L1409 271L1511 275L1599 268L1693 283L1800 248V334H0Z"/>
+  <g fill="#182f26">
+    <use xlink:href="#cycad" transform="translate(50 304) scale(2.61)"/>
+    <use xlink:href="#fern" transform="translate(163 325)"/>
+    <use xlink:href="#fern" transform="translate(457 309) scale(1.2)"/>
+    <use xlink:href="#cycad" transform="translate(567 282) scale(1.683)"/>
+    <use xlink:href="#pine" transform="translate(644 247) scale(2.427)"/>
+    <use xlink:href="#fern" transform="translate(684 290)"/>
+    <use xlink:href="#fern" transform="translate(781 315) scale(.78)"/>
+    <use xlink:href="#fern" transform="translate(1031 321) scale(.95)"/>
+    <use xlink:href="#pine" transform="translate(1185 279) scale(2.33)"/>
+    <use xlink:href="#cycad" transform="translate(1244 302) scale(1.82)"/>
+    <use xlink:href="#fern" transform="translate(1559 314) scale(.81)"/>
+    <use xlink:href="#pine" transform="translate(1774 278) scale(2.512)"/>
+    <path d="M0 274L206 314L332 289L446 301L569 242L700 273L748 304L823 299L939 306L1016 313L1111 304L1232 246L1391 299L1517 311L1643 291L1694 305L1800 234V334H0Z"/>
+  </g>
+
+  <!-- White balcony fascia. -->
+  <rect y="339" width="1800" height="171" fill="#eceae4"/>
+  <g fill="#352f29">
+    <use xlink:href="#sauropod" transform="translate(258 492) scale(1.017)"/>
+    <use xlink:href="#runner" transform="translate(591 492) scale(1.19)"/>
+    <use xlink:href="#plates" transform="translate(858 492) scale(1.32)"/>
+    <use xlink:href="#horned" transform="translate(1128 492) scale(-1.325 1.325)"/>
+    <use xlink:href="#sauropod" transform="translate(1445 492) scale(-1.034 1.034)"/>
+    <use xlink:href="#flyer" transform="translate(475 387) scale(1.033) rotate(8)"/>
+    <use xlink:href="#flyer" transform="translate(953 388) scale(.901) rotate(12)"/>
+    <use xlink:href="#flyer" transform="translate(1604 384) scale(1.41) rotate(-8)"/>
+    <path d="M0 490H1800V494H0Z"/>
+  </g>
+</svg>
